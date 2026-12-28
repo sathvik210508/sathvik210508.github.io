@@ -43,12 +43,13 @@ const projects = [
   },
   {
     number: "03",
-    name: "Hospital Management System",
-    type: "Full-stack application",
+    name: "AI Coal Mine Governance System",
+    type: "AI × Mine Safety & Governance",
     description:
-      "A unified system for doctor, patient and staff workflows.",
-    stack: ["Node.js", "Express", "MySQL"],
-    accent: "violet"
+      "An AI-powered coal mine governance and compliance monitoring platform designed to improve mine safety, streamline statutory compliance, and support intelligent decision-making.",
+    stack: ["Artificial Intelligence", "Full-Stack Development", "Mine Safety"],
+    accent: "violet",
+    github: "https://github.com/sathvik210508/SIH26024-AI-coal-mine-governance-system"
   }
 ];
 
@@ -700,7 +701,7 @@ export default function App() {
                   </div>
 
                   <a
-                    href="https://github.com/sathvik210508"
+                    href={project.github ?? "https://github.com/sathvik210508"}
                     target="_blank"
                     rel="noreferrer"
                     className="project-link"
